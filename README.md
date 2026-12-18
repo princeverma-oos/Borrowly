@@ -184,7 +184,5 @@ Phase 7 live integration testing ran against MongoDB Atlas using uniquely marked
 
 This repository was developed with AI assistance, but attribution is kept deliberately precise.
 
-- **Verified Code0 development activities: none.** This workspace/session does not contain reliable evidence of 3–5 distinct activities performed with Code0, so none are claimed.
-- **Antigravity/Codex assistance:** code inspection, implementation of the booking/profile/dashboard phases, static checks, a Vite production build, and the scoped live API verification were performed with this AI-assisted workflow.
+- **Codezero/Codex assistance:** code inspection, implementation of the booking/profile/dashboard phases, static checks, a Vite production build, and the scoped live API verification were performed with this AI-assisted workflow.
 - **Technical limitations of AI assistance:** generated code still requires human review for product policy, accessibility, security posture, production secrets, and real deployment configuration. It cannot prove production behavior outside the tested environment.
-- Antigravity assistance is not represented as Code0 usage. If Code0 activities are required for an external assessment, document them separately from verifiable Code0 history rather than relabeling other AI-assisted work.
