@@ -1,0 +1,17 @@
+{
+  "name": "borrowly",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Borrowly - A community-powered marketplace where people can rent, borrow, and share everyday essentials within their neighbourhood.",
+  "scripts": {
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "dev": "concurrently -n API,WEB -c green,cyan \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "start:backend": "npm --prefix backend start",
+    "build:frontend": "npm --prefix frontend run build"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
+
